@@ -1,0 +1,2 @@
+# typing the sudo password is annoying
+$USER ALL=(ALL) NOPASSWD: ALL
